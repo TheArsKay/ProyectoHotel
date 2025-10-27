@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_inicio"
+        android:title="INICIO"
+        android:icon="@drawable/ico_inicio"/>
+    <item
+        android:id="@+id/nav_perfil"
+        android:title="MI PERFIL"
+        android:icon="@drawable/ico_perfil"/>
+    <item
+        android:id="@+id/nav_reservas"
+        android:title="MIS RESERVAS"
+        android:icon="@drawable/ico_reservas"/>
+    <item
+        android:id="@+id/nav_ofertas"
+        android:title="OFERTAS"
+        android:icon="@drawable/ico_reservas"/>
+    <item
+        android:id="@+id/nav_experiencias"
+        android:title="EXPERIENCIAS"
+        android:icon="@drawable/ico_experiencias"/>
+</menu>

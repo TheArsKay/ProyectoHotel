@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RegistrarteActivity">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/pasadiso_1"
+        android:scaleType="centerCrop"/>
+
+    <!--Pantalla Oscura-->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="35dp"
+            android:gravity="center">
+
+            <!--Titulo-->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Regístrate"
+                android:textAlignment="center"
+                android:textSize="39sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="40dp"/>
+
+            <!--Nombre y apellidos-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/etNombreR"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/borde_marron"
+                    android:hint="Nombres"
+                    android:padding="10dp"
+                    android:textColor="#000000"
+                    android:textColorHint="#633312"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="8dp" />
+
+                <EditText
+                    android:id="@+id/etApelllidoR"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/borde_marron"
+                    android:hint="Apellidos"
+                    android:padding="10dp"
+                    android:textColor="#000000"
+                    android:textColorHint="#633312"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <!--Seleccion de opciones-->
+            <RadioGroup
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="20dp">
+
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Femenino"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="15sp"/>
+
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Masculino"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="15sp"/>
+
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Neutro"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="15sp"/>
+            </RadioGroup>
+
+            <!--Email-->
+            <EditText
+                android:id="@+id/etCorreoR"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/borde_marron"
+                android:hint="Correo Electrónico"
+                android:inputType="textEmailAddress"
+                android:textColor="#000000"
+                android:textColorHint="#633312"
+                android:padding="10dp"
+                android:textSize="16sp"/>
+
+            <!--New Contra-->
+            <EditText
+                android:id="@+id/etNewContraR"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/borde_marron"
+                android:hint="Nueva Contraseña"
+                android:inputType="textPassword"
+                android:padding="10dp"
+                android:textColor="#000000"
+                android:textColorHint="#633312"
+                android:textSize="16sp"/>
+
+            <!--Boton Registrar-->
+            <Button
+                android:id="@+id/btnInicioSesion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Registrarte"
+                android:textSize="18dp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6E2B22"
+                android:layout_marginBottom="16dp"
+                android:padding="12dp"/>
+
+            <!--Cuenta ya existente-->
+            <TextView
+                android:id="@+id/tvCuentaExistente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="¿Ya tienes una cuenta?"
+                android:textColor="#ffffff"
+                android:textStyle="italic"
+                android:textSize="20sp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="24dp"
+                android:clickable="true"
+                android:focusable="true"/>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

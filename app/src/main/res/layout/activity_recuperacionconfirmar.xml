@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="28dp"
+    android:paddingBottom="28dp"
+    android:background="@drawable/fondo1"
+    tools:context=".Recuperacionconfirmar">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Título -->
+
+        <!-- Subtítulo -->
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="311dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="28dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="RECUPERACIÓN DE CONTRASEÑA"
+            android:textAllCaps="true"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.692"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="326dp"
+            android:layout_height="78dp"
+            android:layout_marginTop="10dp"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:text="Se ha enviado un mensaje a su correo electrónico con un código de verificación"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+
+        <!-- Campo para código -->
+        <EditText
+            android:id="@+id/etVerificationCode"
+            android:layout_width="328dp"
+            android:layout_height="58dp"
+            android:layout_marginTop="36dp"
+            android:background="@android:drawable/edit_text"
+            android:hint="Digita el código recibido"
+            android:inputType="number"
+            android:padding="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvSubtitle" />
+
+        <!-- Botón morado: verificar código -->
+        <Button
+            android:id="@+id/btnVerifyCode"
+            android:layout_width="335dp"
+            android:layout_height="63dp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#3F51B5"
+            android:fontFamily="sans-serif-medium"
+            android:text="VERIFICAR CÓDIGO"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etVerificationCode" />
+
+        <!-- Nueva contraseña -->
+        <EditText
+            android:id="@+id/etNewPassword"
+            android:layout_width="337dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="30dp"
+            android:background="@android:drawable/edit_text"
+            android:hint="Nueva contraseña"
+            android:inputType="textPassword"
+            android:paddingStart="12dp"
+            android:paddingEnd="50dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnVerifyCode" />
+
+        <!-- Ícono mostrar/ocultar contraseña 1 -->
+        <ImageView
+            android:id="@+id/ivTogglePassword1"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_view"
+            android:contentDescription="Mostrar contraseña"
+            app:layout_constraintEnd_toEndOf="@id/etNewPassword"
+            app:layout_constraintBottom_toBottomOf="@id/etNewPassword"
+            app:layout_constraintTop_toTopOf="@id/etNewPassword"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Confirmar contraseña -->
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="333dp"
+            android:layout_height="47dp"
+            android:layout_marginTop="20dp"
+            android:background="@android:drawable/edit_text"
+            android:hint="Confirmar contraseña"
+            android:inputType="textPassword"
+            android:paddingStart="12dp"
+            android:paddingEnd="50dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etNewPassword" />
+
+        <!-- Ícono mostrar/ocultar contraseña 2 -->
+        <ImageView
+            android:id="@+id/ivTogglePassword2"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_view"
+            android:contentDescription="Mostrar contraseña"
+            app:layout_constraintEnd_toEndOf="@id/etConfirmPassword"
+            app:layout_constraintBottom_toBottomOf="@id/etConfirmPassword"
+            app:layout_constraintTop_toTopOf="@id/etConfirmPassword"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Botón confirmar -->
+        <Button
+            android:id="@+id/btnConfirm"
+            android:layout_width="325dp"
+            android:layout_height="69dp"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="#3F51B5"
+            android:fontFamily="sans-serif-medium"
+            android:text="CONFIRMAR"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etConfirmPassword" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
