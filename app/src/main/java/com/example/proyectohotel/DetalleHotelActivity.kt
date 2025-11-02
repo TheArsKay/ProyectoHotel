@@ -37,8 +37,8 @@ class DetalleHotelActivity : AppCompatActivity() {
         viewPager = findViewById(R.id.viewPagerImagenes)
         tvIndicador = findViewById(R.id.tvIndicadorPagina)
 
-        // Lista de imágenes (3 imágenes del hotel)
-        val imagenes = listOf(imagenResId, imagenResId, imagenResId) // Por ahora usa la misma imagen 3 veces
+        // Lista de imágenes diferentes para cada hotel
+        val imagenes = obtenerImagenesHotel(nombreHotel, imagenResId)
         val adapter = ImagePagerAdapter(imagenes)
         viewPager.adapter = adapter
 
@@ -86,7 +86,152 @@ class DetalleHotelActivity : AppCompatActivity() {
         }
     }
 
-    // ✏️ AQUÍ PUEDES EDITAR LAS DESCRIPCIONES COMPLETAS DE CADA HOTEL
+    // Obtener diferentes imágenes para cada hotel
+    private fun obtenerImagenesHotel(nombreHotel: String, imagenBase: Int): List<Int> {
+        return when {
+            nombreHotel.contains("Costa del Sol", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.lima_costa_del_sol_1,
+                    R.drawable.lima_costa_del_sol_2,
+                    R.drawable.lima_costa_del_sol_3
+                )
+            }
+            nombreHotel.contains("Miraflores Park", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.lima_miraflores_park_1,
+                    R.drawable.lima_miraflores_park_2,
+                    R.drawable.lima_miraflores_park_3
+                )
+            }
+            nombreHotel.contains("Hotel B", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.lima_hotel_b_1,
+                    R.drawable.lima_hotel_b_2,
+                    R.drawable.lima_hotel_b_3
+                )
+            }
+            nombreHotel.contains("JW Marriott", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.lima_jw_marriott_1,
+                    R.drawable.lima_jw_marriott_2,
+                    R.drawable.lima_jw_marriott_3
+                )
+            }
+            nombreHotel.contains("Casa Andina", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.lima_casa_andina_1,
+                    R.drawable.lima_casa_andina_2,
+                    R.drawable.lima_casa_andina_3
+                )
+            }
+            nombreHotel.contains("Belmond", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.cusco_belmond_1,
+                    R.drawable.cusco_belmond_2,
+                    R.drawable.cusco_belmond_3
+                )
+            }
+            nombreHotel.contains("Le Foyer", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.arequipa_le_foyer_1,
+                    R.drawable.arequipa_le_foyer_2,
+                    R.drawable.arequipa_le_foyer_3
+                )
+            }
+            nombreHotel.contains("Katari", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.arequipa_katari_1,
+                    R.drawable.arequipa_katari_2,
+                    R.drawable.arequipa_katari_3
+                )
+            }
+            nombreHotel.contains("Sonesta", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.arequipa_sonesta_1,
+                    R.drawable.arequipa_sonesta_2,
+                    R.drawable.arequipa_sonesta_3
+                )
+            }
+            nombreHotel.contains("Las Dunas", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.ica_las_dunas_1,
+                    R.drawable.ica_las_dunas_2,
+                    R.drawable.ica_las_dunas_3
+                )
+            }
+            nombreHotel.contains("Viñas Queirolo", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.ica_vinas_queirolo_1,
+                    R.drawable.ica_vinas_queirolo_2,
+                    R.drawable.ica_vinas_queirolo_3
+                )
+            }
+            nombreHotel.contains("Hotel Sol", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.ica_hotel_sol_1,
+                    R.drawable.ica_hotel_sol_2,
+                    R.drawable.ica_hotel_sol_3
+                )
+            }
+            nombreHotel.contains("Desert Nights", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.ica_desert_nights_1,
+                    R.drawable.ica_desert_nights_2,
+                    R.drawable.ica_desert_nights_3
+                )
+            }
+            nombreHotel.contains("Hacienda San Jose", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.ica_hacienda_san_jose_1,
+                    R.drawable.ica_hacienda_san_jose_2,
+                    R.drawable.ica_hacienda_san_jose_3
+                )
+            }
+            nombreHotel.contains("Punta Sol", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.tumbes_punta_sol_1,
+                    R.drawable.tumbes_punta_sol_2,
+                    R.drawable.tumbes_punta_sol_3
+                )
+            }
+            nombreHotel.contains("Punta Sal", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.tumbes_punta_sal_1,
+                    R.drawable.tumbes_punta_sal_2,
+                    R.drawable.tumbes_punta_sal_3
+                )
+            }
+            nombreHotel.contains("Las Terrazas", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.tumbes_las_terrazas_1,
+                    R.drawable.tumbes_las_terrazas_2,
+                    R.drawable.tumbes_las_terrazas_3
+                )
+            }
+            nombreHotel.contains("Tierra Viva", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.cusco_tierra_viva_1,
+                    R.drawable.cusco_tierra_viva_2,
+                    R.drawable.cusco_tierra_viva_3
+                )
+            }
+            nombreHotel.contains("Hilton", ignoreCase = true) -> {
+                listOf(
+                    R.drawable.cusco_hilton_1,
+                    R.drawable.cusco_hilton_2,
+                    R.drawable.cusco_hilton_3
+                )
+            }
+            else -> {
+                listOf(
+                    imagenBase,
+                    R.drawable.lima_costa_del_sol_1, // Imagen por defecto
+                    R.drawable.lima_costa_del_sol_2  // Otra imagen por defecto
+                )
+            }
+        }
+    }
+
     private fun obtenerDescripcionCompleta(nombreHotel: String): String {
         return when {
             nombreHotel.contains("Costa del Sol", ignoreCase = true) -> {

@@ -33,7 +33,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Buscar Destino"
+                    android:text="Elige tu Destino"
                     android:textColor="@android:color/white"
                     android:textSize="18sp" />
 
@@ -42,7 +42,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginEnd="16dp"
-                    android:text="DEPARTAMENTO"
+                    android:text="ELYSION"
                     android:textColor="@android:color/white"
                     android:textSize="12sp"
                     style="?attr/materialButtonOutlinedStyle" />

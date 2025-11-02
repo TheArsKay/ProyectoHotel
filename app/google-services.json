@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "207277723269",
+    "project_id": "hotel-8415f",
+    "storage_bucket": "hotel-8415f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207277723269:android:5dbaa674b02e9262b6a3ec",
+        "android_client_info": {
+          "package_name": "com.example.proyectohotel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvF05-k06iXs4reY7KSxn9axOSt2ipld0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

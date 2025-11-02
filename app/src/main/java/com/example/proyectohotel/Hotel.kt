@@ -5,5 +5,5 @@ data class Hotel(
     val descripcion: String,
     val estrellas: Int,
     val precio: String,
-    val imagenResId: Int
+    val imagenes: List<Int>
 )

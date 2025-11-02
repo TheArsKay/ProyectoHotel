@@ -37,7 +37,11 @@ class HotelAdapter(private val hoteles: List<Hotel>) :
         holder.nombre.text = hotel.nombre
         holder.descripcion.text = hotel.descripcion
         holder.precio.text = hotel.precio
-        holder.imagen.setImageResource(hotel.imagenResId)
+
+        // Mostrar solo la PRIMERA imagen en la lista
+        if (hotel.imagenes.isNotEmpty()) {
+            holder.imagen.setImageResource(hotel.imagenes[0])
+        }
 
         // Configurar estrellas según el rating
         val stars = listOf(holder.star1, holder.star2, holder.star3, holder.star4, holder.star5)
@@ -49,7 +53,6 @@ class HotelAdapter(private val hoteles: List<Hotel>) :
             }
         }
 
-    // Click en "Ver más +" abre el detalle del hotel
         holder.verMas.setOnClickListener {
             val context = holder.itemView.context
             val intent = Intent(context, DetalleHotelActivity::class.java)
@@ -57,12 +60,11 @@ class HotelAdapter(private val hoteles: List<Hotel>) :
             intent.putExtra("DESCRIPCION", hotel.descripcion)
             intent.putExtra("ESTRELLAS", hotel.estrellas)
             intent.putExtra("PRECIO", hotel.precio)
-            intent.putExtra("IMAGEN", hotel.imagenResId)
+            intent.putExtra("IMAGENES", hotel.imagenes.toIntArray()) // ← Pasar TODAS las imágenes
             intent.putExtra("UBICACION", obtenerUbicacion(hotel.nombre))
             context.startActivity(intent)
         }
 
-        // También hacer click en toda la tarjeta
         holder.itemView.setOnClickListener {
             val context = holder.itemView.context
             val intent = Intent(context, DetalleHotelActivity::class.java)
@@ -70,7 +72,7 @@ class HotelAdapter(private val hoteles: List<Hotel>) :
             intent.putExtra("DESCRIPCION", hotel.descripcion)
             intent.putExtra("ESTRELLAS", hotel.estrellas)
             intent.putExtra("PRECIO", hotel.precio)
-            intent.putExtra("IMAGEN", hotel.imagenResId)
+            intent.putExtra("IMAGENES", hotel.imagenes.toIntArray())
             intent.putExtra("UBICACION", obtenerUbicacion(hotel.nombre))
             context.startActivity(intent)
         }

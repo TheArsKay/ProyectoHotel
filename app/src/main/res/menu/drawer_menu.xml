@@ -13,11 +13,7 @@
         android:title="MIS RESERVAS"
         android:icon="@drawable/ico_reservas"/>
     <item
-        android:id="@+id/nav_ofertas"
-        android:title="OFERTAS"
-        android:icon="@drawable/ico_reservas"/>
-    <item
-        android:id="@+id/nav_experiencias"
-        android:title="EXPERIENCIAS"
-        android:icon="@drawable/ico_experiencias"/>
+        android:id="@+id/nav_cerrar_sesion"
+        android:title="CERRAR SESIÓN"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel" />
 </menu>
